@@ -8,11 +8,13 @@
     "start": "next start"
   },
   "dependencies": {
+    "@carbon/react": "^1.122.1",
     "@supabase/supabase-js": "^2.120.0",
     "maplibre-gl": "^5.24.1",
     "next": "^16.2.0",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "sass": "^1.108.2"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
