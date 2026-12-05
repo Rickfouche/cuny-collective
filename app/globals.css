@@ -26,3 +26,75 @@ button:disabled { opacity: .6; cursor: wait; }
 .results button:hover { background: #e2eee7; }
 .map-frame { margin-top: 16px; border: 1px solid #dce5de; border-radius: 13px; overflow: hidden; background: #eaf0eb; }
 .map { height: clamp(290px, 60dvh, 620px); width: 100%; }
+
+/* PASS 11 — Mobile responsive optimization */
+
+@media screen and (max-width: 768px) {
+
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .collective-app,
+  .collective-auth {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .collective-app *,
+  .collective-auth * {
+    box-sizing: border-box;
+  }
+
+  .collective-app header {
+    padding: 12px !important;
+    gap: 8px !important;
+    min-width: 0;
+  }
+
+  .collective-app header h1 {
+    font-size: 26px !important;
+    margin: 4px 0 10px;
+  }
+
+  .collective-app input,
+  .collective-app select,
+  .collective-app textarea,
+  .collective-auth input {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    font-size: 16px !important;
+  }
+
+  .collective-app header input,
+  .collective-app header select {
+    width: 100% !important;
+    min-height: 40px;
+  }
+
+  .collective-app header button {
+    padding: 9px 12px !important;
+    font-size: 13px !important;
+    min-height: 44px;
+  }
+
+  .collective-app aside {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .collective-app img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .collective-app .maplibregl-map {
+    width: 100% !important;
+    min-height: 45dvh;
+  }
+}
